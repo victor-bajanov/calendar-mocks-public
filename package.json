@@ -1,0 +1,33 @@
+{
+  "name": "calendar-mocks",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Stateful fakes of Google Calendar, Gmail and OAuth, and Microsoft Graph and Entra, for local end-to-end tests",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./scrub": "./src/scrub/index.ts",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "serve": "node src/server/cli.ts",
+    "scrub": "node src/scrub/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.21",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}
